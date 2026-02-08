@@ -24,26 +24,31 @@ function App() {
 
   return (
     <>
-      <Container className="App mt-5">
+      <header className="app-header">
+        <h1 className="app-title">My React App</h1>
+      </header>
+      <Container className="App">
         {!login ? (
-          <Card className="login-card">
-            <Card.Body>
-              <Card.Title className="text-center mb-4">Login</Card.Title>
-              <LoginForm />
-              <div className="text-center mt-3">
-                <p className="mb-2">Or login with Facebook:</p>
-                <FacebookLogin
-                  appId="YOUR_FACEBOOK_APP_ID"
-                  autoLoad={false}
-                  fields="name,email,picture"
-                  callback={responseFacebook}
-                  cssClass="btn btn-primary"
-                  icon="fa-facebook"
-                  textButton=" Login with Facebook"
-                />
-              </div>
-            </Card.Body>
-          </Card>
+          <>
+            <h3 className="login-instruction">Please login using one of the following:</h3>
+            <Card className="login-card">
+              <Card.Body>
+                <LoginForm />
+                <div className="fb-login-wrapper">
+                  <FacebookLogin
+                    appId="1227049546045489"
+                    autoLoad={false}
+                    scope="public_profile,email"
+                    fields="name,email,picture"
+                    callback={responseFacebook}
+                    cssClass="btn-fb-login"
+                    icon="fa-facebook"
+                    textButton=" LOGIN WITH FACEBOOK"
+                  />
+                </div>
+              </Card.Body>
+            </Card>
+          </>
         ) : (
           <Home name={data.name} email={data.email} picture={data.picture} />
         )}
@@ -55,16 +60,16 @@ function App() {
 function LoginForm() {
   return (
     <Form>
-      <Form.Group className="mb-3" controlId="formBasicEmail">
-        <Form.Label>Email address</Form.Label>
-        <Form.Control type="email" placeholder="Enter email" />
+      <Form.Group className="mb-3" controlId="formName">
+        <Form.Label>Name:</Form.Label>
+        <Form.Control type="text" placeholder="Your name" />
       </Form.Group>
-      <Form.Group className="mb-3" controlId="formBasicPassword">
-        <Form.Label>Password</Form.Label>
-        <Form.Control type="password" placeholder="Password" />
+      <Form.Group className="mb-3" controlId="formEmail">
+        <Form.Label>Email:</Form.Label>
+        <Form.Control type="email" placeholder="Your Email" />
       </Form.Group>
-      <Button variant="primary" type="submit">
-        Submit
+      <Button variant="success" type="submit" className="btn-login">
+        Login
       </Button>
     </Form>
   );

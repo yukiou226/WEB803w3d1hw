@@ -1,19 +1,104 @@
+/* App wrapper - content left-aligned on page */
 .App {
-  text-align: center;
   min-height: 100vh;
-  padding-top: 2rem;
+  padding: 2rem 1rem;
+  max-width: 600px;
+  margin: 0;
+  text-align: left;
 }
 
+/* Header strip - greyish white */
+.app-header {
+  background-color: #e8e8e8;
+  padding: 1rem 1.5rem;
+  margin: 0 0 1.5rem 0;
+  width: 100%;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #333;
+  text-align: left;
+}
+
+/* Instruction text */
+.login-instruction {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+/* Login card - white box */
 .login-card {
   max-width: 450px;
-  margin: 0 auto;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
 }
 
-.login-card .card-title {
-  font-size: 1.5rem;
+.login-card .card-body {
+  padding: 1.5rem;
 }
 
+/* Green Login button */
+.btn-login {
+  background-color: #28a745 !important;
+  border-color: #28a745 !important;
+  color: #fff !important;
+  padding: 0.5rem 1.25rem;
+}
+
+.btn-login:hover {
+  background-color: #218838 !important;
+  border-color: #1e7e34 !important;
+  color: #fff !important;
+}
+
+/* Facebook button - blue, full width, rounded */
+.fb-login-wrapper {
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.btn-fb-login {
+  width: 100% !important;
+  background-color: #1877f2 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  padding: 0.6rem 1rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.btn-fb-login:hover {
+  background-color: #166fe5 !important;
+  color: #fff !important;
+}
+
+/* Override react-facebook-login default button styles */
+.fb-login-wrapper button {
+  width: 100% !important;
+  background-color: #1877f2 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  padding: 0.6rem 1rem !important;
+}
+
+.fb-login-wrapper button:hover {
+  background-color: #166fe5 !important;
+  color: #fff !important;
+}
+
+/* Home card */
 .home-card {
   max-width: 500px;
   margin: 0 auto;
