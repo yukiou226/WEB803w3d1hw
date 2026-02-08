@@ -1,0 +1,25 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  padding-top: 2rem;
+}
+
+.login-card {
+  max-width: 450px;
+  margin: 0 auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-card .card-title {
+  font-size: 1.5rem;
+}
+
+.home-card {
+  max-width: 500px;
+  margin: 0 auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.home-card .card-title {
+  font-size: 1.5rem;
+}
